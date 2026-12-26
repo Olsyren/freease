@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 freease — Modul 12: URL Safety Scanner (deteksi phishing / tautan berbahaya)
-by: Kodok-Kejepit
+by: Olsyren
 
 Scanner DEFENSIF untuk memeriksa sebuah tautan SEBELUM Anda membukanya.
 Tujuannya persis seperti memeriksa paket sebelum dibuka: semua pemeriksaan

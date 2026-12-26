@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 freease — Modul 9: ExifTool Metadata Extractor
-by: Kodok-Kejepit
+by: Olsyren
 
 Ekstraksi metadata file lokal atau URL remote (EXIF, GPS → Google Maps, IPTC,
 XMP, metadata dokumen) lewat binary ExifTool, plus penilaian privasi: data apa

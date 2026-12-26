@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 freease — Modul 10: Media Downloader
-by: Kodok-Kejepit
+by: Olsyren
 
 Download video / musik / foto dari YouTube, YouTube Music, Pinterest, dan
 situs lain yang didukung yt-dlp (TikTok, Instagram, X, SoundCloud, Facebook,

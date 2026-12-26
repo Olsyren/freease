@@ -10,7 +10,7 @@
 # freease
 
 Tool recon dan audit attack surface berbasis terminal, ditulis dengan Python.
-Versi 1.64.2, oleh Kodok-Kejepit.
+Versi 1.64.2, oleh Olsyren.
 
 freease menggabungkan beberapa pekerjaan yang biasanya butuh banyak tool terpisah:
 recon domain, port scan, deteksi WAF, WHOIS, cek keamanan email, cek username,
@@ -47,7 +47,7 @@ lain), serta pemutar audio/video. Semuanya dijalankan dari satu perintah,
 Butuh Python 3.9 atau lebih baru.
 
 ```bash
-git clone https://github.com/Kodok-Kejepit/freease.git
+git clone https://github.com/Olsyren/freease.git
 cd freease
 pip install -r requirements.txt
 python freease.py --help
@@ -57,7 +57,7 @@ Di Termux:
 
 ```bash
 pkg install python git ffmpeg mpv exiftool
-git clone https://github.com/Kodok-Kejepit/freease.git
+git clone https://github.com/Olsyren/freease.git
 cd freease
 pip install -r requirements.txt
 ```

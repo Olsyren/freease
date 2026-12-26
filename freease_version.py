@@ -6,4 +6,4 @@ Semua modul mengambil versi dari sini, jadi saat rilis cukup ubah satu baris
 """
 
 __version__ = "1.64.2"
-__author__ = "Kodok-Kejepit"
+__author__ = "Olsyren"

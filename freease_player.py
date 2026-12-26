@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 freease — Modul 11: Media Player (Audio / Video di terminal)
-by: Kodok-Kejepit
+by: Olsyren
 
 Memutar hampir semua jenis audio & video langsung dari terminal Linux / Termux.
 Engine di-deteksi otomatis dengan prioritas kualitas vs kompatibilitas:

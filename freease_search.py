@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 freease — Modul 13: Search
-by: Kodok-Kejepit
+by: Olsyren
 
 Cari lagu / video dari judul atau penggalan lirik, atau cari apa saja di web,
 lalu langsung putar, unduh, buka, atau periksa keamanan link hasil pilihan.
